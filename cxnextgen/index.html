@@ -297,6 +297,7 @@ img{ display:block; max-width:100%; }
 (function(){
   var b=document.getElementById('vplay'); if(!b) return;
   b.addEventListener('click',function(){
+    if(window.gtag){ gtag('event','click',{event_category:'video',event_label:'play_conversation',page_location:window.location.href}); }
     var f=document.createElement('iframe');
     f.src='https://www.youtube.com/embed/D9o2s5YPFUo?autoplay=1&rel=0&cc_load_policy=0';
     f.title='חוויית לקוח הדור הבא';
