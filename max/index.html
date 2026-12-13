@@ -165,8 +165,8 @@ footer a{color:var(--orange);font-weight:800}
     <article class="card">
       <span class="card-num">03</span>
       <div class="thumb"><img src="assets/worksheet/slide-001.jpg?v=3" alt="" loading="lazy" style="object-fit:contain"></div>
-      <h2>דף עבודה: מגמות</h2>
-      <p>תבנית התרגיל — איזו מגמה בחרתם, איך תנצלו אותה ומה התועלת שתקבלו.</p>
+      <h2>דפי עבודה: מגמות ומשאבים</h2>
+      <p>שתי תבניות התרגיל — ניצול מגמה, ואיחוד משימות למשאב שכבר יש לכם.</p>
       <div class="btns">
         <button class="btn btn-main" onclick="openViewer('worksheet')">
           <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8S1 12 1 12z"/><circle cx="12" cy="12" r="3"/></svg>
@@ -174,7 +174,11 @@ footer a{color:var(--orange);font-weight:800}
         </button>
         <a class="btn btn-ghost" href="files/daf-avoda-megamot.pptx?v=3" download="דף עבודה - מגמות.pptx">
           <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
-          הורדה
+          הורדת דף מגמות
+        </a>
+        <a class="btn btn-ghost" href="files/daf-avoda-mashabim.pptx?v=3" download="דף עבודה - תרגיל משאבים.pptx">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+          הורדת דף משאבים
         </a>
       </div>
     </article>
@@ -230,7 +234,7 @@ footer a{color:var(--orange);font-weight:800}
 const DECKS = {
   trends:    {title:'מצגת מגמות 2027',   dir:'assets/trends/',    count:81},
   summary:   {title:'תקציר המגמות',      dir:'assets/summary/',   count:1},
-  worksheet: {title:'דף עבודה: מגמות',   dir:'assets/worksheet/', count:1},
+  worksheet: {title:'דפי עבודה',         dir:'assets/worksheet/', count:2},
   questions: {title:'שאלות מנחות',       dir:'assets/questions/', count:5}
 };
 let cur = null, idx = 0;
