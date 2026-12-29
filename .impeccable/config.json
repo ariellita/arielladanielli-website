@@ -1,0 +1,26 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "cxnextgen/index.html"
+        ],
+        "createdAt": "2026-12-02T17:26:14.444Z",
+        "reason": "assistant: false positive; .blk has padding clamp(28px,4vw,44px), .about/.talk inset children via inner .wrap padding (18-56px), verified in CSS and screenshots"
+      },
+      {
+        "rule": "cream-palette",
+        "value": "*",
+        "files": [
+          "cxnextgen/index.html"
+        ],
+        "createdAt": "2026-12-02T17:27:24.313Z",
+        "reason": "user confirmed: Ariella chose to keep the cream page background"
+      }
+    ]
+  }
+}
